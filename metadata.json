@@ -1,0 +1,6 @@
+{
+  "name": "MERN Stack Learning Management System",
+  "description": "Production-grade full-stack LMS platform with course management, student dashboards, interactive quizzes, graded assignments, role-based auth, and MERN architecture explorer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
